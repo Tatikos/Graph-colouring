@@ -1,4 +1,4 @@
-# EPL341 – Assignment 2: Maximum k-Colorable Subgraph Solver
+# EPL341 Assignment 2: Maximum k-Colorable Subgraph Solver
 
 ## Description
 
@@ -15,7 +15,7 @@ The problem is encoded as a **Partial Maximum Satisfiability (MaxSAT)** instance
 | `color[v][i]` | Node v is assigned color i |
 
 **Soft clauses (maximised):**
-- `in[v]` with weight 1 for every node v — the solver maximises the number of included nodes.
+- `in[v]` with weight 1 for every node v, the solver maximises the number of included nodes.
 
 **Hard clauses (must be satisfied):**
 - If v ∈ V', it must receive at least one color.
@@ -25,8 +25,8 @@ The problem is encoded as a **Partial Maximum Satisfiability (MaxSAT)** instance
 ## Requirements
 
 - Python 3.8+
-- [NetworkX](https://networkx.org/) – random graph generation
-- [PySAT](https://github.com/pysathq/pysat) – MaxSAT solving
+- [NetworkX](https://networkx.org/)  random graph generation
+- [PySAT](https://github.com/pysathq/pysat)  MaxSAT solving
 
 Install dependencies:
 
@@ -62,8 +62,8 @@ python3 solver.py N k p
 
 ## Output Format
 
-**Line 1** – all edges of the generated graph, space-separated, each written as `v-u` where v < u.  
-**Line 2** – colorings of the nodes in V', space-separated, each written as `v:c`.
+**Line 1**) all edges of the generated graph, space-separated, each written as `v-u` where v < u.  
+**Line 2**) colorings of the nodes in V', space-separated, each written as `v:c`.
 
 ### Example
 
